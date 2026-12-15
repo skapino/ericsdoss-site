@@ -2,23 +2,31 @@
 
 This site is one file: `index.html`. It has no build step and no database.
 
-## Put it online (Netlify, free)
+It is hosted free on GitHub Pages from this repository (`skapino/ericsdoss-site`, branch `main`).
 
-1. Go to https://app.netlify.com/drop and sign up.
-2. Drag the folder that holds `index.html` onto the page. The site goes live right away.
-3. To use your own domain (for example ericdoss.com): in Netlify, open the site, go to **Domain management**, choose **Add a domain**, and follow the steps. Buy the domain there or at any registrar.
+Live site: https://skapino.github.io/ericsdoss-site/
 
-GitHub Pages also works if you prefer it.
+## How publishing works
+
+Any change pushed to the `main` branch goes live automatically, usually within a minute or two. You can check progress on the repository's **Actions** tab.
+
+GitHub Pages settings: Settings > Pages > Deploy from a branch > `main` / `(root)`.
 
 ## Update it
+
+The easiest way: ask Claude for the change (for example, "add my spring panel at OU to Speaking"). Claude edits `index.html` and pushes it, and the site updates on its own.
+
+To edit it yourself on GitHub: open `index.html`, click the pencil icon, make your change, and click **Commit changes**.
 
 Each section in `index.html` has a comment that marks where to add new items:
 
 - **Now:** edit the blue box and change the "Last updated" date.
 - **Timeline:** copy a `<div class="year">` block and paste it at the top for the new year.
 - **Speaking and events:** copy an `<li>` block and paste it at the top of the list.
-- **Photo:** save a headshot as `photo.jpg` in the same folder and follow the note in the hero section.
+- **Photo:** upload a headshot named `photo.jpg` to this repository and follow the note in the hero section.
 
-After editing, drag the folder onto Netlify again (Deploys tab) to publish.
+## Use your own domain
 
-The easiest way: send Claude the new item ("add my January 2027 panel at the OK Legislature") and ask for an updated `index.html`.
+1. In the repository, go to Settings > Pages > **Custom domain**, enter the domain (for example ericdoss.com), and click **Save**.
+2. At your domain registrar, add the DNS records GitHub lists in its "Managing a custom domain" guide (four A records for the root domain, or a CNAME record pointing `www` to `skapino.github.io`).
+3. Once the domain is working, check **Enforce HTTPS** on the same Pages settings screen.
