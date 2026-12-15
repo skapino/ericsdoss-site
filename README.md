@@ -23,7 +23,7 @@ Each section in `index.html` has a comment that marks where to add new items:
 - **Now:** edit the blue box and change the "Last updated" date.
 - **Timeline:** copy a `<div class="year">` block and paste it at the top for the new year.
 - **Speaking and events:** copy an `<li>` block and paste it at the top of the list.
-- **Photo:** upload a headshot named `photo.jpg` to this repository and follow the note in the hero section.
+- **Photo:** to change the headshot, upload a new square image named `photo.jpg` to replace the current one.
 
 ## Use your own domain
 
